@@ -1,3 +1,11 @@
+edk2 (2024.08-2deepin6) unstable; urgency=medium
+
+  * Fix CVE-2025-2295, CVE-2025-2296: Integer overflow in Variable
+    boundary check
+  * Fix CVE-2025-3770: SMM IDT register handling vulnerability
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 13 May 2026 19:51:51 +0800
+
 edk2 (2024.08-2deepin5) unstable; urgency=medium
 
   * Add loongarch64 support:
